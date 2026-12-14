@@ -12,16 +12,114 @@
 <meta property="og:url" content="https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Announce Discord Events So Nobody Asks 'What Time Is That for Me?'","author":{"@type":"Organization","name":"Event Time Board"},"datePublished":"2026-12-14","mainEntityOfPage":"https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html"}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://musesaddam.github.io/event-time-board/#website",
+      "name": "Event Time Board: Discord Event Times Without the Timezone Mess",
+      "url": "https://musesaddam.github.io/event-time-board/",
+      "description": "Practical checklists for Discord server admins and event hosts who want clear announcements, reminders, RSVPs, and recurring event posts in every timezone.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html#webpage",
+      "url": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html",
+      "name": "Announce Discord Events So Nobody Asks 'What Time Is That for Me?' | Event Time Board",
+      "description": "Announce Discord events with timestamps that render in each member's local timezone, plus a copy-paste post format, RSVP steps, and an organiser checklist.",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/event-time-board/#website"
+      },
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://musesaddam.github.io/event-time-board/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Announce Discord Events So Nobody Asks 'What Time Is That for Me?'",
+          "item": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Announce Discord Events So Nobody Asks 'What Time Is That for Me?'",
+      "author": {
+        "@type": "Organization",
+        "name": "Event Time Board"
+      },
+      "datePublished": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html#webpage"
+      },
+      "@id": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html#article",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/event-time-board/#website"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Event Time Board: Discord Event Times Without the Timezone Mess",
+        "url": "https://musesaddam.github.io/event-time-board/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I list city times as well as a Discord timestamp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A city list helps only the readers who live in those cities, and it can go stale when daylight saving shifts one place but not another. Let the timestamp carry the start time, since Discord shows it in each reader's local timezone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which timestamp style should lead an event announcement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lead with the F style, which gives the full date and time, and add the R style beside it for a relative line such as in 2 days. That pair answers both questions members ask: exactly when it starts, and how soon that is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if members still ask what time the event starts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the pinned post first. The usual causes are a plain clock time left in the text, an old timestamp from a copied post, or the start line buried below other details. Fix the pin, then reply with a link back to it."
+          }
+        }
+      ],
+      "@id": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html#faq",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html#webpage"
+      }
+    }
+  ]
+}
 </script>
 </head>
 <body>
 <header class="site-head">
 <p class="eyebrow">For server admins and event hosts</p>
-<p class="site-name"><a href="index.html">Event Time Board</a></p>
+<p class="site-name"><a href="https://musesaddam.github.io/event-time-board/">Event Time Board</a></p>
 <p class="tagline">Pin the time once. Let every member read it in their own timezone.</p>
 <nav class="main-nav" aria-label="Main navigation">
-<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+<a href="https://musesaddam.github.io/event-time-board/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
 </nav>
 </header>
 <main>
@@ -29,7 +127,7 @@
 <h1>Announce Discord Events So Nobody Asks 'What Time Is That for Me?'</h1>
 <p class="meta">Event Time Board, organiser guide</p>
 <p class="lede">You know the reply. You post a game night for Saturday at 7 pm, and within five minutes three people ask which timezone you mean. One person guesses, another converts it wrong, and your announcement thread turns into a maths lesson instead of an RSVP list.</p>
-<p>The fix is to stop asking members to convert anything. Discord timestamps render in each reader's local timezone, so one post shows the correct local time to a member in London, Toronto, or Sydney at the same moment. You write the time once, correctly, and Discord handles the rest. If you keep a tidy set of guides like the ones on our <a href="index.html">Event Time Board homepage</a>, this announcement format is the first one worth learning.</p>
+<p>The fix is to stop asking members to convert anything. Discord timestamps render in each reader's local timezone, so one post shows the correct local time to a member in London, Toronto, or Sydney at the same moment. You write the time once, correctly, and Discord handles the rest. If you keep a tidy set of guides like the ones on our <a href="https://musesaddam.github.io/event-time-board/">Event Time Board homepage</a>, this announcement format is the first one worth learning.</p>
 
 <h2>How a Discord timestamp works</h2>
 <p>The format is <code>&lt;t:UNIX:STYLE&gt;</code>. The middle number is Unix time, a count of seconds since 1 January 1970 in UTC. The final letter picks how the date is displayed. The styles are <code>t</code> for short time, <code>T</code> for long time with seconds, <code>d</code> for short date, <code>D</code> for long date, <code>f</code> for short date and time, <code>F</code> for the full date and time, and <code>R</code> for a relative phrase such as "in 2 hours".</p>
@@ -69,11 +167,21 @@ Late joiners welcome for the first 30 minutes.</code></pre>
 <p>The biggest trap is mixing formats. If you write "7 pm" in plain text and add a timestamp below it, people will trust whichever one they read first, and the two may not match after an edit. Let the timestamp carry the time, and use plain text only for things like duration: "runs about two hours" is safe, because it does not depend on a timezone.</p>
 <p>The second trap is a wrong Unix number, which can move your event by hours or days. Preview the post and check the rendered date matches your plan.</p>
 <p>Do this well and the replies under your announcement change. Instead of timezone questions, you get sign ups, team picks, and the odd snack debate. That is the thread you wanted in the first place.</p>
+
+<section>
+<h2>Frequently asked questions</h2>
+<h3>Should I list city times as well as a Discord timestamp?</h3>
+<p>No. A city list helps only the readers who live in those cities, and it can go stale when daylight saving shifts one place but not another. Let the timestamp carry the start time, since Discord shows it in each reader&#x27;s local timezone.</p>
+<h3>Which timestamp style should lead an event announcement?</h3>
+<p>Lead with the F style, which gives the full date and time, and add the R style beside it for a relative line such as in 2 days. That pair answers both questions members ask: exactly when it starts, and how soon that is.</p>
+<h3>What if members still ask what time the event starts?</h3>
+<p>Check the pinned post first. The usual causes are a plain clock time left in the text, an old timestamp from a copied post, or the start line buried below other details. Fix the pin, then reply with a link back to it.</p>
+</section>
 </article>
 </main>
 <footer class="site-foot">
 <nav aria-label="Footer navigation">
-<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+<a href="https://musesaddam.github.io/event-time-board/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
 </nav>
 <p>Event Time Board. Practical notes for Discord event organisers.</p>
 </footer>

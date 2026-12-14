@@ -12,16 +12,114 @@
 <meta property="og:url" content="https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Recurring Discord Events: A Schedule Post That Stays Correct","author":{"@type":"Organization","name":"Event Time Board"},"datePublished":"2026-12-14","mainEntityOfPage":"https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html"}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://musesaddam.github.io/event-time-board/#website",
+      "name": "Event Time Board: Discord Event Times Without the Timezone Mess",
+      "url": "https://musesaddam.github.io/event-time-board/",
+      "description": "Practical checklists for Discord server admins and event hosts who want clear announcements, reminders, RSVPs, and recurring event posts in every timezone.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html#webpage",
+      "url": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html",
+      "name": "Recurring Discord Events: A Schedule Post That Stays Correct | Event Time Board",
+      "description": "Run weekly or monthly Discord events with a schedule post that stays correct. Learn why timestamps need refreshing each cycle and how to handle daylight saving.",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/event-time-board/#website"
+      },
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://musesaddam.github.io/event-time-board/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Recurring Discord Events: A Schedule Post That Stays Correct",
+          "item": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Recurring Discord Events: A Schedule Post That Stays Correct",
+      "author": {
+        "@type": "Organization",
+        "name": "Event Time Board"
+      },
+      "datePublished": "2026-12-14",
+      "mainEntityOfPage": {
+        "@id": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html#webpage"
+      },
+      "@id": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html#article",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/event-time-board/#website"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Event Time Board: Discord Event Times Without the Timezone Mess",
+        "url": "https://musesaddam.github.io/event-time-board/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a Discord timestamp repeat every week on its own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A timestamp points at one exact moment. After that moment passes, the relative R style counts into the past, such as 3 days ago. Each new session needs a fresh timestamp, or a bot or scheduled event feature to create the occurrence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should stay fixed when daylight saving changes the clocks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Decide in advance and say so in the post. Most hosts keep the host local time steady and let other regions absorb the shift. In changeover weeks, add one line telling members to check the timestamp for their own local start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I post when a recurring event skips a week?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Post a short note in the usual channel saying there is no session this week, and give the return date as a timestamp. Silence makes members guess whether the event ended. A clear return date keeps the rhythm alive."
+          }
+        }
+      ],
+      "@id": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html#faq",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html#webpage"
+      }
+    }
+  ]
+}
 </script>
 </head>
 <body>
 <header class="site-head">
 <p class="eyebrow">For server admins and event hosts</p>
-<p class="site-name"><a href="index.html">Event Time Board</a></p>
+<p class="site-name"><a href="https://musesaddam.github.io/event-time-board/">Event Time Board</a></p>
 <p class="tagline">Pin the time once. Let every member read it in their own timezone.</p>
 <nav class="main-nav" aria-label="Main navigation">
-<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+<a href="https://musesaddam.github.io/event-time-board/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
 </nav>
 </header>
 <main>
@@ -29,7 +127,7 @@
 <h1>Recurring Discord Events: A Schedule Post That Stays Correct</h1>
 <p class="meta">Event Time Board, organiser guide</p>
 <p class="lede">A weekly quiz, a Sunday raid, a monthly book club. Recurring events build a server's rhythm, but they also create a special kind of time confusion: the pinned post from three weeks ago that still looks official and is quietly wrong.</p>
-<p>This guide shows how to run a repeating event with a schedule post you can trust. The short version is simple. Describe the pattern in words, give the next session a real timestamp, and refresh that timestamp every cycle. Our <a href="index.html">Event Time Board homepage</a> collects the companion guides for announcements, reminders, and templates.</p>
+<p>This guide shows how to run a repeating event with a schedule post you can trust. The short version is simple. Describe the pattern in words, give the next session a real timestamp, and refresh that timestamp every cycle. Our <a href="https://musesaddam.github.io/event-time-board/">Event Time Board homepage</a> collects the companion guides for announcements, reminders, and templates.</p>
 
 <h2>The honest limit of a fixed timestamp</h2>
 <p>Here is the fact to build around: a fixed timestamp does not repeat weekly by itself. A code such as <code>&lt;t:1767225600:F&gt;</code> points at one exact moment. Once that moment passes, the relative form <code>&lt;t:1767225600:R&gt;</code> starts counting into the past, saying things like "3 days ago". It will never roll forward to next week on its own.</p>
@@ -69,11 +167,21 @@ Host rota and scores are in the thread below.</code></pre>
 <p>If nobody can reliably edit the post, use a bot or Discord's scheduled event feature to create each occurrence. Keep the pinned post as the summary, matched to whatever the bot created.</p>
 <p>Plan for skipped weeks too. Say "No quiz this Saturday" with a return timestamp such as <code>&lt;t:1735689600:t&gt;</code>. Silence kills a recurring event, not the odd week off.</p>
 <p>Keep the pattern in words, the next date in a fresh timestamp, and one named person in charge of the edit. Do those three things and your schedule post stays correct all year, clock changes included.</p>
+
+<section>
+<h2>Frequently asked questions</h2>
+<h3>Does a Discord timestamp repeat every week on its own?</h3>
+<p>No. A timestamp points at one exact moment. After that moment passes, the relative R style counts into the past, such as 3 days ago. Each new session needs a fresh timestamp, or a bot or scheduled event feature to create the occurrence.</p>
+<h3>What should stay fixed when daylight saving changes the clocks?</h3>
+<p>Decide in advance and say so in the post. Most hosts keep the host local time steady and let other regions absorb the shift. In changeover weeks, add one line telling members to check the timestamp for their own local start.</p>
+<h3>What should I post when a recurring event skips a week?</h3>
+<p>Post a short note in the usual channel saying there is no session this week, and give the return date as a timestamp. Silence makes members guess whether the event ended. A clear return date keeps the rhythm alive.</p>
+</section>
 </article>
 </main>
 <footer class="site-foot">
 <nav aria-label="Footer navigation">
-<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+<a href="https://musesaddam.github.io/event-time-board/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
 </nav>
 <p>Event Time Board. Practical notes for Discord event organisers.</p>
 </footer>

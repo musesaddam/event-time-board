@@ -13,16 +13,80 @@
 <link rel="stylesheet" href="style.css">
 <meta name="google-site-verification" content="AIoJ-VDIyu0MJ6j12Pf9-ejQH0FWiaNnf_ltpWmtdrY" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Event Time Board","url":"https://musesaddam.github.io/event-time-board/","description":"Practical checklists for Discord event scheduling, announcements, reminders, and RSVPs across timezones."}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://musesaddam.github.io/event-time-board/#website",
+      "name": "Event Time Board: Discord Event Times Without the Timezone Mess",
+      "url": "https://musesaddam.github.io/event-time-board/",
+      "description": "Practical checklists for Discord server admins and event hosts who want clear announcements, reminders, RSVPs, and recurring event posts in every timezone.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://musesaddam.github.io/event-time-board/#webpage",
+      "url": "https://musesaddam.github.io/event-time-board/",
+      "name": "Event Time Board: Discord Event Times Without the Timezone Mess",
+      "description": "Practical checklists for Discord server admins and event hosts who want clear announcements, reminders, RSVPs, and recurring event posts in every timezone.",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/event-time-board/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do Discord timestamps show the right time for every member?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A timestamp marks one exact moment, and Discord displays it in each viewer's local timezone. A member in London and a member in Sydney see different clock times for the same event, and both readings are correct."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which timestamp styles should an event post use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use F for the full date and time as the main start line, and add R for the relative countdown. The other styles are t short time, T long time, d short date, D long date, and f short date and time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many reminders does a Discord event need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most events do well with three: 24 hours before for planning, 1 hour before for preparation, and one at the start for joining. Small casual nights may need only two. Ping an opt in role, not the whole server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do when an event time changes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Edit the pinned announcement first, remove the old start time, and put the new timestamp near the top. Then post one short update message explaining the change and how to update an RSVP, because edits alone notify nobody."
+          }
+        }
+      ],
+      "@id": "https://musesaddam.github.io/event-time-board/#faq",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/event-time-board/#webpage"
+      }
+    }
+  ]
+}
 </script>
 </head>
 <body>
 <header class="site-head">
 <p class="eyebrow">For server admins and event hosts</p>
-<p class="site-name"><a href="index.html">Event Time Board</a></p>
+<p class="site-name"><a href="https://musesaddam.github.io/event-time-board/">Event Time Board</a></p>
 <p class="tagline">Pin the time once. Let every member read it in their own timezone.</p>
 <nav class="main-nav" aria-label="Main navigation">
-<a href="index.html">Home</a>
+<a href="https://musesaddam.github.io/event-time-board/">discord timestamp generator</a>
 <a href="about.html">About</a>
 <a href="contact.html">Contact</a>
 <a href="privacy.html">Privacy</a>
@@ -31,7 +95,7 @@
 <main>
 <h1>Run Discord events people can actually show up to on time</h1>
 <p class="lede">Most event confusion is not a motivation problem. It is a clock problem. You post "Saturday at 7 pm" from your desk, half the server reads it in another country, and the replies start before anyone has opened the RSVP list.</p>
-<p>Discord timestamps fix that one weak point. A code such as <code>&lt;t:1767225600:F&gt;</code> renders in each reader's local timezone, so the same post shows the right local date and time to everyone who sees it. The number is Unix time, a count of seconds since 1 January 1970 in UTC, and the letter after it picks the display style. If you need a quick way to turn a planned date into that code before you post, a <a href="https://dctimestampgen.com/">discord time converter</a> does the arithmetic for you and saves the mental maths across offsets and daylight saving changes.</p>
+<p>Discord timestamps fix that one weak point. A code such as <code>&lt;t:1767225600:F&gt;</code> renders in each reader's local timezone, so the same post shows the right local date and time to everyone who sees it. The number is Unix time, a count of seconds since 1 January 1970 in UTC, and the letter after it picks the display style. If you need a quick way to turn a planned date into that code before you post, a <a href="https://dctimestampgen.com/">discord timestamp generator</a> does the arithmetic for you and saves the mental maths across offsets and daylight saving changes.</p>
 <p>This board collects short, practical guides for organisers. Each one gives you a post you can copy, a checklist you can run through in two minutes, and the traps that catch hosts again and again, from reminder timing to last minute changes.</p>
 
 <section aria-label="Guides">
@@ -75,10 +139,39 @@
 </ul>
 </div>
 <p>Start with the announcement guide if your event posts draw questions. Start with the template if you host often and want the same tidy format every week. Either way, the goal stays simple: one pinned post, one clear time, and a room that fills up when it should.</p>
+
+<section>
+<h2>How a clear event post works</h2>
+<p>Start with one pinned announcement that carries everything a member needs to decide. Name the event, put the start in a timestamp, name the channel, say what to bring, and finish with one RSVP step. Most people scan on a phone, so they should not have to hunt through chat history to learn whether they can attend.</p>
+<p>In the code <code>&lt;t:UNIX:STYLE&gt;</code>, the number marks one exact moment and the final letter chooses how Discord shows it. Use <code>F</code> for the full date and time, then add <code>R</code> for a relative line such as in 3 days. Readers see the same event in their own local time. Reminders point back to that pinned post, and changes edit it first.</p>
+</section>
+<section>
+<h2>Who this board is for</h2>
+<p>Event Time Board is for hosts who run game nights, watch parties, quizzes, classes, book clubs, raids, and community calls for people in more than one timezone. It suits a small server where one admin does everything, and a larger server where several hosts share a rota and need posts that read the same each week. You need no bot and no timezone tables: copy a block, swap in your details, and preview the result before pinning it.</p>
+</section>
+<section>
+<h2>Common mistakes that empty a voice channel</h2>
+<p>The first mistake is a plain clock time with no date or zone, such as Saturday at 7. That line means different moments to different readers. The second is spreading the plan across messages, with the title in one channel, the time in another, and the RSVP thread somewhere else. Keep the facts together and pin them. The third is silence after a change. Editing a post notifies nobody, so a moved event also needs one short update message with the new timestamp and fresh RSVP instructions.</p>
+</section>
+<section>
+<h2>What the five guides cover</h2>
+<p>The announcement guide shows how to write the first post so timezone questions never start, and the template guide turns that format into a reusable block. The reminders guide gives wording for 24 hours before, 1 hour before, and the moment you go live. The recurring events guide explains why a fixed timestamp never rolls forward by itself, and the last minute changes guide covers delays, moves, and cancellations. Start with the problem your server had last week.</p>
+</section>
+<section>
+<h2>Frequently asked questions</h2>
+<h3>Do Discord timestamps show the right time for every member?</h3>
+<p>Yes. A timestamp marks one exact moment, and Discord displays it in each viewer's local timezone. A member in London and a member in Sydney see different clock times for the same event, and both readings are correct.</p>
+<h3>Which timestamp styles should an event post use?</h3>
+<p>Use <code>F</code> for the full date and time as the main start line, and add <code>R</code> for the relative countdown. The other styles are <code>t</code> short time, <code>T</code> long time, <code>d</code> short date, <code>D</code> long date, and <code>f</code> short date and time.</p>
+<h3>How many reminders does a Discord event need?</h3>
+<p>Most events do well with three: 24 hours before for planning, 1 hour before for preparation, and one at the start for joining. Small casual nights may need only two. Ping an opt in role, not the whole server.</p>
+<h3>What should I do when an event time changes?</h3>
+<p>Edit the pinned announcement first, remove the old start time, and put the new timestamp near the top. Then post one short update message explaining the change and how to update an RSVP, because edits alone notify nobody.</p>
+</section>
 </main>
 <footer class="site-foot">
 <nav aria-label="Footer navigation">
-<a href="index.html">Home</a>
+<a href="https://musesaddam.github.io/event-time-board/">discord timestamp generator</a>
 <a href="about.html">About</a>
 <a href="contact.html">Contact</a>
 <a href="privacy.html">Privacy</a>
