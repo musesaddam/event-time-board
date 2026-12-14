@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recurring Discord Events: A Schedule Post That Stays Correct | Event Time Board</title>
+<meta name="description" content="Run weekly or monthly Discord events with a schedule post that stays correct. Learn why timestamps need refreshing each cycle and how to handle daylight saving.">
+<link rel="canonical" href="https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Recurring Discord Events: A Schedule Post That Stays Correct">
+<meta property="og:description" content="Run weekly or monthly Discord events with a schedule post that stays correct. Learn why timestamps need refreshing each cycle and how to handle daylight saving.">
+<meta property="og:url" content="https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Recurring Discord Events: A Schedule Post That Stays Correct","author":{"@type":"Organization","name":"Event Time Board"},"datePublished":"2026-12-14","mainEntityOfPage":"https://musesaddam.github.io/event-time-board/recurring-events-discord-schedule.html"}
+</script>
+</head>
+<body>
+<header class="site-head">
+<p class="eyebrow">For server admins and event hosts</p>
+<p class="site-name"><a href="index.html">Event Time Board</a></p>
+<p class="tagline">Pin the time once. Let every member read it in their own timezone.</p>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</nav>
+</header>
+<main>
+<article>
+<h1>Recurring Discord Events: A Schedule Post That Stays Correct</h1>
+<p class="meta">Event Time Board, organiser guide</p>
+<p class="lede">A weekly quiz, a Sunday raid, a monthly book club. Recurring events build a server's rhythm, but they also create a special kind of time confusion: the pinned post from three weeks ago that still looks official and is quietly wrong.</p>
+<p>This guide shows how to run a repeating event with a schedule post you can trust. The short version is simple. Describe the pattern in words, give the next session a real timestamp, and refresh that timestamp every cycle. Our <a href="index.html">Event Time Board homepage</a> collects the companion guides for announcements, reminders, and templates.</p>
+
+<h2>The honest limit of a fixed timestamp</h2>
+<p>Here is the fact to build around: a fixed timestamp does not repeat weekly by itself. A code such as <code>&lt;t:1767225600:F&gt;</code> points at one exact moment. Once that moment passes, the relative form <code>&lt;t:1767225600:R&gt;</code> starts counting into the past, saying things like "3 days ago". It will never roll forward to next week on its own.</p>
+<p>That means recurring posts need a fresh timestamp each cycle, or help from a bot or Discord's scheduled event feature. Editing one pinned post each week takes a minute. What matters is that someone owns that edit, every time.</p>
+
+<h2>A schedule post that separates pattern from next date</h2>
+<p>The trick is to split the post into two parts. The pattern line explains the rhythm in plain words, which never goes stale. The next session line carries the timestamp, which you replace each cycle. Like this:</p>
+<pre><code>**Weekly Community Quiz**
+Pattern: every Saturday evening, about 90 minutes
+Next session: &lt;t:1767225600:F&gt; (&lt;t:1767225600:R&gt;)
+Where: #quiz-room voice channel
+RSVP: react to this post before the start
+Host rota and scores are in the thread below.</code></pre>
+<p>Members who plan their week use the pattern. Members deciding about tonight use the timestamp, which renders in each reader's local timezone. Because the pattern has no clock time in plain text, there is nothing to contradict the timestamp after an edit. If you want more fields, such as a host name and a theme, start from our <a href="discord-event-post-template.html">copy-paste Discord event post template for every timezone</a> and add a pattern line at the top.</p>
+
+<h2>Why the Unix number changes every week</h2>
+<p>A Discord timestamp is built from Unix time, a count of seconds since 1 January 1970 in UTC, followed by a style letter in the format <code>&lt;t:UNIX:STYLE&gt;</code>. Next Saturday at the same local time is exactly 604800 seconds later in a normal week, so the number grows by that amount each cycle. The background is explained well in the reference article on <a href="https://en.wikipedia.org/wiki/Unix_time">Unix time and how the count works</a>.</p>
+<p>Generate a fresh code for each date and preview the result. Styles are <code>t</code>, <code>T</code>, <code>d</code>, <code>D</code>, <code>f</code>, <code>F</code>, and <code>R</code> for relative. For a schedule post, <code>F</code> plus <code>R</code> covers almost every question.</p>
+
+<h2>Daylight saving is where recurring events break</h2>
+<p>Twice a year, many regions shift their clocks on different weekends. A fresh timestamp handles this correctly, because each reader sees their own local version of one absolute moment.</p>
+<p>Your job is to decide what stays fixed. Most hosts keep the host's local time steady and let other regions absorb the shift. Say so in the post during changeover weeks: "Clocks change this weekend, check the timestamp above for your local start." That one line prevents the annual argument. Pair it with the reminder rhythm in our guide to <a href="event-reminders-discord-timestamps.html">event reminders at 24 hours, 1 hour, and starting now</a> so the change reaches people who never reread pinned posts.</p>
+
+<div class="checklist">
+<h2>Weekly refresh checklist</h2>
+<ul>
+<li>Generate a fresh timestamp for the next session. Never reuse last week's code.</li>
+<li>Edit the pinned schedule post, then check the relative line counts forward.</li>
+<li>Update the theme, host, or any changed details in the same edit.</li>
+<li>Clear last week's reactions if you use them for RSVPs, or start a fresh thread.</li>
+<li>Post one short note that the next session is set, linking back to the pinned post.</li>
+<li>In clock change weeks, add a line telling members to check their local time.</li>
+</ul>
+</div>
+
+<h2>When to hand the job to a bot or scheduled events</h2>
+<p>If nobody can reliably edit the post, use a bot or Discord's scheduled event feature to create each occurrence. Keep the pinned post as the summary, matched to whatever the bot created.</p>
+<p>Plan for skipped weeks too. Say "No quiz this Saturday" with a return timestamp such as <code>&lt;t:1735689600:t&gt;</code>. Silence kills a recurring event, not the odd week off.</p>
+<p>Keep the pattern in words, the next date in a fresh timestamp, and one named person in charge of the edit. Do those three things and your schedule post stays correct all year, clock changes included.</p>
+</article>
+</main>
+<footer class="site-foot">
+<nav aria-label="Footer navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</nav>
+<p>Event Time Board. Practical notes for Discord event organisers.</p>
+</footer>
+</body>
+</html>

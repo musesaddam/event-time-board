@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Copy-Paste Discord Event Post Template That Works in Every Timezone | Event Time Board</title>
+<meta name="description" content="Copy this Discord event post template with timestamp fields, RSVP lines, host notes, and variants for game nights, watch parties, classes, and community calls.">
+<link rel="canonical" href="https://musesaddam.github.io/event-time-board/discord-event-post-template.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A Copy-Paste Discord Event Post Template That Works in Every Timezone">
+<meta property="og:description" content="Copy this Discord event post template with timestamp fields, RSVP lines, host notes, and variants for game nights, watch parties, classes, and community calls.">
+<meta property="og:url" content="https://musesaddam.github.io/event-time-board/discord-event-post-template.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"A Copy-Paste Discord Event Post Template That Works in Every Timezone","author":{"@type":"Organization","name":"Event Time Board"},"datePublished":"2026-12-14","mainEntityOfPage":"https://musesaddam.github.io/event-time-board/discord-event-post-template.html"}
+</script>
+</head>
+<body>
+<header class="site-head">
+<p class="eyebrow">For server admins and event hosts</p>
+<p class="site-name"><a href="index.html">Event Time Board</a></p>
+<p class="tagline">Pin the time once. Let every member read it in their own timezone.</p>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</nav>
+</header>
+<main>
+<article>
+<h1>A Copy-Paste Discord Event Post Template That Works in Every Timezone</h1>
+<p class="meta">Event Time Board, organiser guide</p>
+<p class="lede">If you host more than once a month, you should not be writing event posts from scratch. A template keeps every announcement complete, makes your server look organised, and means a backup host can post in your place without guessing your format.</p>
+<p>The template below is built around one idea: the start time lives in a Discord timestamp, which renders in each reader's local timezone, so the post works for your whole server at once. It is one of the core tools we keep on our <a href="index.html">Event Time Board homepage</a> for admins and hosts.</p>
+
+<h2>The template</h2>
+<p>Copy this block, replace the bracketed parts, and swap in a fresh timestamp for your date. Keep the field order the same every time, so regulars learn where to look.</p>
+<pre><code>**[Event name]**
+Host: [your name or @host]
+Starts: &lt;t:1767225600:F&gt; (&lt;t:1767225600:R&gt;)
+Runs: about [length], late joiners [welcome / spectate only]
+Where: [channel name or meeting point]
+Bring: [game installed, film queued, notes, character sheet]
+RSVP: [react with a check mark / reply in this thread]
+Notes: [rules, content warnings, backup plan]</code></pre>
+<p>Each field earns its place. Host says who to ask, Starts gives the date plus countdown, and Where, Bring, and RSVP remove the most common follow up questions.</p>
+
+<h2>Filling in the timestamp field</h2>
+<p>The format is <code>&lt;t:UNIX:STYLE&gt;</code>. The number is Unix time, seconds since 1 January 1970 in UTC, and the letter chooses the display. The styles are <code>t</code> for short time, <code>T</code> for long time, <code>d</code> for short date, <code>D</code> for long date, <code>f</code> for short date and time, <code>F</code> for full date and time, and <code>R</code> for relative phrases such as "in 2 hours".</p>
+<p>In the template, <code>&lt;t:1767225600:F&gt;</code> gives the complete start and <code>&lt;t:1767225600:R&gt;</code> adds the countdown. A shorter line such as <code>&lt;t:1735689600:t&gt;</code> suits a casual note where the date is already clear. If you want background on why local times differ across your server, the reference article on <a href="https://en.wikipedia.org/wiki/Time_zone">time zones and how offsets work</a> explains it plainly. The practical point for hosts is that the timestamp removes the conversion step for every reader.</p>
+
+<h2>Variants for common event types</h2>
+<h3>Game night</h3>
+<p>Add the game name, platform, and whether people need the game installed before the start. Note team size and how teams are picked. If downloads are large, say so in the Bring field, because a 40 gigabyte update discovered at start time helps nobody.</p>
+<h3>Watch party</h3>
+<p>Name the film or episode, where it streams, and whether you press play together or use a shared screen. Add a runtime and a spoiler rule. A short intermission note helps people plan snacks and breaks.</p>
+<h3>Class or workshop</h3>
+<p>List what to read or install beforehand, whether questions go in chat or voice, and whether a recording or notes will be posted afterwards. People plan differently when they know they can catch up later.</p>
+
+<h2>Using the template week after week</h2>
+<p>Save the blank template where your mod team can find it, such as a pinned message in a staff channel or a shared note. Each event, copy it, fill the fields, generate a fresh timestamp, and preview the rendered post before you pin it. That preview step catches the classic errors: last week's date, the wrong channel, and an RSVP line left over from a different event.</p>
+<p>Be honest about repetition. A fixed timestamp does not repeat weekly by itself, so a recurring event needs a fresh timestamp each cycle or a bot or scheduled event feature to create each occurrence. Our guide to <a href="recurring-events-discord-schedule.html">recurring Discord events and schedule posts</a> shows how to add a pattern line to this template for weekly events. When the post is live, the reminder wording in our guide to <a href="event-reminders-discord-timestamps.html">Discord event reminders at 24 hours, 1 hour, and starting now</a> points people back to it.</p>
+
+<div class="checklist">
+<h2>Template checklist before you post</h2>
+<ul>
+<li>Every bracketed field replaced, with nothing left as placeholder text.</li>
+<li>Timestamp is fresh for this date and previewed after posting.</li>
+<li>Relative <code>R</code> line sits beside the full <code>F</code> start time.</li>
+<li>Meeting place and Bring field match the actual plan.</li>
+<li>One RSVP method, stated in one line.</li>
+<li>Post pinned, with reminders planned for the day before and the hour before.</li>
+</ul>
+</div>
+
+<h2>Small touches that make the template yours</h2>
+<p>Once the fields are stable, add one line of personality: a theme, a prize, a running joke, or last week's winner. Keep it to one line. The template's job is clarity, and a wall of jokes above the start time pushes the useful details off a phone screen.</p>
+<p>Review the template every few months. If members keep asking the same question, that question deserves a field. If a field is always empty, cut it. A template that reflects your real events stays in use, and a template in use is what makes every announcement feel calm, clear, and easy to say yes to.</p>
+</article>
+</main>
+<footer class="site-foot">
+<nav aria-label="Footer navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</nav>
+<p>Event Time Board. Practical notes for Discord event organisers.</p>
+</footer>
+</body>
+</html>

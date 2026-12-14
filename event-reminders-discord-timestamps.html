@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Reminders in Discord: 24 Hours, 1 Hour, Starting Now | Event Time Board</title>
+<meta name="description" content="Send Discord event reminders at 24 hours, 1 hour, and start time using relative timestamps, with copy-paste wording that helps without spamming your channel.">
+<link rel="canonical" href="https://musesaddam.github.io/event-time-board/event-reminders-discord-timestamps.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Event Reminders in Discord: 24 Hours, 1 Hour, Starting Now">
+<meta property="og:description" content="Send Discord event reminders at 24 hours, 1 hour, and start time using relative timestamps, with copy-paste wording that helps without spamming your channel.">
+<meta property="og:url" content="https://musesaddam.github.io/event-time-board/event-reminders-discord-timestamps.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Event Reminders in Discord: 24 Hours, 1 Hour, Starting Now","author":{"@type":"Organization","name":"Event Time Board"},"datePublished":"2026-12-14","mainEntityOfPage":"https://musesaddam.github.io/event-time-board/event-reminders-discord-timestamps.html"}
+</script>
+</head>
+<body>
+<header class="site-head">
+<p class="eyebrow">For server admins and event hosts</p>
+<p class="site-name"><a href="index.html">Event Time Board</a></p>
+<p class="tagline">Pin the time once. Let every member read it in their own timezone.</p>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</nav>
+</header>
+<main>
+<article>
+<h1>Event Reminders in Discord: 24 Hours, 1 Hour, Starting Now</h1>
+<p class="meta">Event Time Board, organiser guide</p>
+<p class="lede">People rarely skip your event because they lost interest. They skip it because Tuesday got busy, the announcement scrolled away, and by the time they remembered, the voice channel was already full of people mid game.</p>
+<p>Three reminders fix most of that, if each one has a clear job. One at 24 hours helps people plan. One at 1 hour helps people prepare. One at the start helps people join. This guide gives you the wording for all three, built on timestamps so every reminder reads correctly in every timezone. It pairs naturally with the other organiser notes on our <a href="index.html">Event Time Board homepage</a>.</p>
+
+<h2>Why reminders should carry timestamps too</h2>
+<p>A reminder that says "tomorrow at 7" repeats the original problem. A reminder that carries the event timestamp, such as <code>&lt;t:1767225600:F&gt;</code>, renders in each reader's local timezone, and the relative form <code>&lt;t:1767225600:R&gt;</code> does the countdown for you, showing phrases like "in 2 hours" or "in 20 minutes" that update as time passes.</p>
+<p>That relative style is the workhorse of reminders. You write the post once, and it stays accurate whenever someone reads it, even hours later. The format is <code>&lt;t:UNIX:STYLE&gt;</code>, where the number counts seconds since 1 January 1970 in UTC and the letter sets the display: <code>t</code>, <code>T</code>, <code>d</code>, <code>D</code>, <code>f</code>, <code>F</code>, or <code>R</code> for relative. If you want to sanity check what a start time looks like around the world, the <a href="https://www.timeanddate.com/worldclock/">world clock at timeanddate.com</a> is a handy cross check for hosts.</p>
+
+<h2>The 24 hour reminder: help people plan</h2>
+<p>Send this one a day ahead, in the same channel as the announcement. Its job is planning, not excitement. Restate the event, the start, and anything people need to arrange, such as installing a game, finishing a chapter, or bringing a character sheet. This is also the moment to close or chase RSVPs.</p>
+<pre><code>**Tomorrow: Community Quiz**
+Starts &lt;t:1767225600:F&gt; (&lt;t:1767225600:R&gt;)
+Teams of four, sign up in the pinned post.
+New players welcome, no prep needed.</code></pre>
+<p>Tag only the role that opted in to event pings, if your server has one. Pinging everyone for every reminder trains people to mute your channel, which defeats the purpose. If your announcement post needs work first, our guide on how to <a href="announce-discord-events-with-timestamps.html">announce Discord events without timezone questions</a> sets up the post these reminders point back to.</p>
+
+<h2>The 1 hour reminder: help people prepare</h2>
+<p>An hour out, the message gets shorter and more practical. People need the meeting place, any last setup steps, and a sense of how long the event runs. Keep it to three or four lines so it reads well on a phone lock screen.</p>
+<pre><code>Quiz starts &lt;t:1767225600:R&gt; in #quiz-room.
+Grab a drink, check your mic, teams are posted in the thread.
+Late joiners can spectate until round two.</code></pre>
+<p>This is also the right moment to mention the backup plan. If the main host is running late or the voice channel changes, say it here and edit the pinned announcement to match. One clear update beats three scattered corrections.</p>
+
+<h2>The starting now reminder: help people join</h2>
+<p>At the start, post once, plainly, with the channel name and an open door for latecomers. Do not relitigate the schedule. People reading this message need a door, not a recap.</p>
+<pre><code>**We are live now** in #quiz-room.
+Started &lt;t:1767225600:R&gt;. Jump in, spectating is open
+and we will slot late joiners in at the break.</code></pre>
+<p>Notice the relative timestamp still earns its place. Someone who finds the message twenty minutes late sees exactly how late they are and can decide whether joining still makes sense. That small honesty saves awkward arrivals and repeated "did it start yet" questions.</p>
+
+<div class="checklist">
+<h2>Reminder checklist</h2>
+<ul>
+<li>Three reminders planned when the event is announced, not improvised later.</li>
+<li>Every reminder carries the same event timestamp as the pinned post.</li>
+<li>24 hour post covers planning, RSVPs, and anything to prepare.</li>
+<li>1 hour post covers meeting place, setup, and the backup plan.</li>
+<li>Starting now post is short, names the channel, and welcomes late joiners.</li>
+<li>Pings go to an opt in role, never to everyone by default.</li>
+</ul>
+</div>
+
+<h2>Adjust the rhythm to the event</h2>
+<p>Not every event needs all three. A casual night may need only two. A tournament or class deserves the full set. Match the weight to the cost of forgetting.</p>
+<p>Recurring events need extra care, because a fixed timestamp does not repeat weekly by itself. Each cycle needs a fresh timestamp in the announcement and in every reminder, or a bot or scheduled event feature to create the new occurrence. Our guide to <a href="recurring-events-discord-schedule.html">recurring Discord events with a schedule post that stays correct</a> walks through that weekly refresh.</p>
+<p>Keep reminders short, timed, and timestamped, and attendance stops depending on luck. People plan at 24 hours, prepare at 1 hour, and walk through the door when you say you are live.</p>
+</article>
+</main>
+<footer class="site-foot">
+<nav aria-label="Footer navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</nav>
+<p>Event Time Board. Practical notes for Discord event organisers.</p>
+</footer>
+</body>
+</html>

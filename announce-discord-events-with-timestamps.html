@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Announce Discord Events So Nobody Asks 'What Time Is That for Me?' | Event Time Board</title>
+<meta name="description" content="Announce Discord events with timestamps that render in each member's local timezone, plus a copy-paste post format, RSVP steps, and an organiser checklist.">
+<link rel="canonical" href="https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Announce Discord Events So Nobody Asks 'What Time Is That for Me?'">
+<meta property="og:description" content="Announce Discord events with timestamps that render in each member's local timezone, plus a copy-paste post format, RSVP steps, and an organiser checklist.">
+<meta property="og:url" content="https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Announce Discord Events So Nobody Asks 'What Time Is That for Me?'","author":{"@type":"Organization","name":"Event Time Board"},"datePublished":"2026-12-14","mainEntityOfPage":"https://musesaddam.github.io/event-time-board/announce-discord-events-with-timestamps.html"}
+</script>
+</head>
+<body>
+<header class="site-head">
+<p class="eyebrow">For server admins and event hosts</p>
+<p class="site-name"><a href="index.html">Event Time Board</a></p>
+<p class="tagline">Pin the time once. Let every member read it in their own timezone.</p>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</nav>
+</header>
+<main>
+<article>
+<h1>Announce Discord Events So Nobody Asks 'What Time Is That for Me?'</h1>
+<p class="meta">Event Time Board, organiser guide</p>
+<p class="lede">You know the reply. You post a game night for Saturday at 7 pm, and within five minutes three people ask which timezone you mean. One person guesses, another converts it wrong, and your announcement thread turns into a maths lesson instead of an RSVP list.</p>
+<p>The fix is to stop asking members to convert anything. Discord timestamps render in each reader's local timezone, so one post shows the correct local time to a member in London, Toronto, or Sydney at the same moment. You write the time once, correctly, and Discord handles the rest. If you keep a tidy set of guides like the ones on our <a href="index.html">Event Time Board homepage</a>, this announcement format is the first one worth learning.</p>
+
+<h2>How a Discord timestamp works</h2>
+<p>The format is <code>&lt;t:UNIX:STYLE&gt;</code>. The middle number is Unix time, a count of seconds since 1 January 1970 in UTC. The final letter picks how the date is displayed. The styles are <code>t</code> for short time, <code>T</code> for long time with seconds, <code>d</code> for short date, <code>D</code> for long date, <code>f</code> for short date and time, <code>F</code> for the full date and time, and <code>R</code> for a relative phrase such as "in 2 hours".</p>
+<p>For an announcement, pair two styles together. Use <code>&lt;t:1767225600:F&gt;</code> for the full, unambiguous start, then add <code>&lt;t:1767225600:R&gt;</code> right after it so readers also see how far away the event is. The full form stops arguments about the day. The relative form helps people decide if they can still make dinner first. Together they answer both questions your members actually ask.</p>
+
+<h2>A post format that answers everything up front</h2>
+<p>Good announcements follow the same order every time, so regulars can scan them in seconds. Title first, then the time, then where to meet, then what to bring, then one RSVP action. Here is a block you can copy and adjust:</p>
+<pre><code>**Saturday Game Night**
+Starts: &lt;t:1767225600:F&gt; (&lt;t:1767225600:R&gt;)
+Where: #voice-lounge, then the party channel
+Bring: the game installed and updated
+RSVP: react with a check mark if you are coming
+Late joiners welcome for the first 30 minutes.</code></pre>
+<p>Notice what is missing. There is no list of city times, no "7 pm EST / 4 pm PST" line that goes stale when daylight saving shifts, and no need for anyone to reply just to check the clock. If your server also uses Discord's built in event tools, read the official guide to <a href="https://support.discord.com/hc/en-us/articles/1500000466882-Scheduled-Events">Discord Scheduled Events</a> and keep the time in that listing matched to the time in your post.</p>
+
+<h2>Make the RSVP step impossible to miss</h2>
+<p>You also need a headcount. Pick one RSVP method and state it in one line. A reaction suits casual nights. A thread reply is better when you need names or choices.</p>
+<p>Say when RSVPs close and how to withdraw. For a fuller layout, our <a href="discord-event-post-template.html">copy-paste Discord event post template</a> has fields for hosts, rules, and backup plans.</p>
+
+<h2>Pin it, then remind on a schedule</h2>
+<p>An announcement buried under chat is the same as no announcement. Pin the post in your events channel, or put it in a thread and link that thread from a pinned index message. Then plan your reminders before you need them, rather than posting in a panic on the day. The rhythm in our guide to <a href="event-reminders-discord-timestamps.html">Discord event reminders at 24 hours, 1 hour, and starting now</a> works well for most community events.</p>
+<p>Keep the original post as the single source of truth. If plans change, edit that post and note what changed at the top.</p>
+
+<div class="checklist">
+<h2>Announcement checklist</h2>
+<ul>
+<li>Title says what the event is, in plain words.</li>
+<li>Start time uses the <code>F</code> style, with an <code>R</code> relative line beside it.</li>
+<li>Meeting place is named, with a channel link or clear channel name.</li>
+<li>One RSVP action, with a closing time.</li>
+<li>Post is pinned, and reminders are planned before the day arrives.</li>
+<li>Any later change edits the original post first.</li>
+</ul>
+</div>
+
+<h2>Common mistakes to avoid</h2>
+<p>The biggest trap is mixing formats. If you write "7 pm" in plain text and add a timestamp below it, people will trust whichever one they read first, and the two may not match after an edit. Let the timestamp carry the time, and use plain text only for things like duration: "runs about two hours" is safe, because it does not depend on a timezone.</p>
+<p>The second trap is a wrong Unix number, which can move your event by hours or days. Preview the post and check the rendered date matches your plan.</p>
+<p>Do this well and the replies under your announcement change. Instead of timezone questions, you get sign ups, team picks, and the odd snack debate. That is the thread you wanted in the first place.</p>
+</article>
+</main>
+<footer class="site-foot">
+<nav aria-label="Footer navigation">
+<a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</nav>
+<p>Event Time Board. Practical notes for Discord event organisers.</p>
+</footer>
+</body>
+</html>

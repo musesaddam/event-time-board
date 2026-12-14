@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Time Board: Discord Event Times Without the Timezone Mess</title>
+<meta name="description" content="Practical checklists for Discord server admins and event hosts who want clear announcements, reminders, RSVPs, and recurring event posts in every timezone.">
+<link rel="canonical" href="https://musesaddam.github.io/event-time-board/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Event Time Board: Discord Event Times Without the Timezone Mess">
+<meta property="og:description" content="Practical checklists for Discord server admins and event hosts who want clear announcements, reminders, RSVPs, and recurring event posts in every timezone.">
+<meta property="og:url" content="https://musesaddam.github.io/event-time-board/">
+<link rel="stylesheet" href="style.css">
+<meta name="google-site-verification" content="AIoJ-VDIyu0MJ6j12Pf9-ejQH0FWiaNnf_ltpWmtdrY" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Event Time Board","url":"https://musesaddam.github.io/event-time-board/","description":"Practical checklists for Discord event scheduling, announcements, reminders, and RSVPs across timezones."}
+</script>
+</head>
+<body>
+<header class="site-head">
+<p class="eyebrow">For server admins and event hosts</p>
+<p class="site-name"><a href="index.html">Event Time Board</a></p>
+<p class="tagline">Pin the time once. Let every member read it in their own timezone.</p>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy</a>
+</nav>
+</header>
+<main>
+<h1>Run Discord events people can actually show up to on time</h1>
+<p class="lede">Most event confusion is not a motivation problem. It is a clock problem. You post "Saturday at 7 pm" from your desk, half the server reads it in another country, and the replies start before anyone has opened the RSVP list.</p>
+<p>Discord timestamps fix that one weak point. A code such as <code>&lt;t:1767225600:F&gt;</code> renders in each reader's local timezone, so the same post shows the right local date and time to everyone who sees it. The number is Unix time, a count of seconds since 1 January 1970 in UTC, and the letter after it picks the display style. If you need a quick way to turn a planned date into that code before you post, a <a href="https://dctimestampgen.com/">discord time converter</a> does the arithmetic for you and saves the mental maths across offsets and daylight saving changes.</p>
+<p>This board collects short, practical guides for organisers. Each one gives you a post you can copy, a checklist you can run through in two minutes, and the traps that catch hosts again and again, from reminder timing to last minute changes.</p>
+
+<section aria-label="Guides">
+<div class="board">
+<article class="card">
+<span class="pin">Announcements</span>
+<h2><a href="announce-discord-events-with-timestamps.html">Announce Discord Events So Nobody Asks 'What Time Is That for Me?'</a></h2>
+<p>Write the first post so the time, place, and RSVP step are clear at a glance.</p>
+</article>
+<article class="card">
+<span class="pin">Recurring</span>
+<h2><a href="recurring-events-discord-schedule.html">Recurring Discord Events: A Schedule Post That Stays Correct</a></h2>
+<p>Keep a weekly or monthly rhythm honest, with a fresh timestamp for each cycle.</p>
+</article>
+<article class="card">
+<span class="pin">Reminders</span>
+<h2><a href="event-reminders-discord-timestamps.html">Event Reminders in Discord: 24 Hours, 1 Hour, Starting Now</a></h2>
+<p>Three short nudges that help people plan, without turning your channel into spam.</p>
+</article>
+<article class="card">
+<span class="pin">Template</span>
+<h2><a href="discord-event-post-template.html">A Copy-Paste Discord Event Post Template That Works in Every Timezone</a></h2>
+<p>One reusable block for game nights, watch parties, classes, and community calls.</p>
+</article>
+<article class="card">
+<span class="pin">Changes</span>
+<h2><a href="last-minute-event-changes-discord.html">Last-Minute Event Changes in Discord Without the Confusion</a></h2>
+<p>Move, delay, or cancel an event and make sure the new plan is the one people see.</p>
+</article>
+</div>
+</section>
+
+<div class="checklist">
+<h2>The two minute organiser checklist</h2>
+<ul>
+<li>Put the full date and time in a timestamp, not plain text alone.</li>
+<li>Add a relative line such as <code>&lt;t:1767225600:R&gt;</code> so readers see how soon it starts.</li>
+<li>Say where to meet and what to bring in the same post.</li>
+<li>Give one clear RSVP action, then pin the post until the event ends.</li>
+<li>Send reminders on a schedule, and edit the original post if plans change.</li>
+</ul>
+</div>
+<p>Start with the announcement guide if your event posts draw questions. Start with the template if you host often and want the same tidy format every week. Either way, the goal stays simple: one pinned post, one clear time, and a room that fills up when it should.</p>
+</main>
+<footer class="site-foot">
+<nav aria-label="Footer navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy</a>
+</nav>
+<p>Event Time Board. Practical notes for Discord event organisers.</p>
+</footer>
+</body>
+</html>
